@@ -3,7 +3,7 @@ import * as mysql from 'mysql';
 import { exec } from 'child_process';
 import * as http from 'http';
 /**
- * This is a OWASP A02:2021 Cryptographic Failure.
+ * This is a OWASP A02:2021 Cryptographic Failure..
 The problem is that the username and the password for the database is being shared in the code.
 This is not safe because sensitive personal data in the code is being shared on GitHub or online in general. 
 this is a security risk because anyone can log into your database if they get the password and log in.
